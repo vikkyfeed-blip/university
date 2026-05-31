@@ -1,0 +1,7 @@
+.venv
+.idea
+.DS_Store
+.claude
+CLAUDE.md
+node_modules
+.vscode
